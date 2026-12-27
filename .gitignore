@@ -1,0 +1,12 @@
+# Build outputs & binaries (never push compiled EXEs or local DBs to GitHub/Render)
+bin/
+obj/
+dist/
+*.exe
+*.pdb
+*.db
+*.db-wal
+*.db-shm
+.vs/
+*.user
+*.log

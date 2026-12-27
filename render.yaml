@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: ahmedtech-remote-studio-server
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: ServerSettings__TokenSigningSecret
+        generateValue: true
+      - key: ServerSettings__DatabasePath
+        value: /tmp/remotestudio.db
